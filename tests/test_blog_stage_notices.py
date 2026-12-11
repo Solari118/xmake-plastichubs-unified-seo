@@ -18,7 +18,7 @@ class BlogStageNoticeTests(unittest.TestCase):
     def setUp(self):
         self.temp = TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
-        self.project = Path(self.temp.name)
+        self.project = Path(self.temp.name).resolve()
         self.run = self.project / "runs/current-blog"
         self.run.mkdir(parents=True)
         self.state = self.run / "state.json"

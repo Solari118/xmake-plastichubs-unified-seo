@@ -17,7 +17,7 @@ class FullCorpusScopeTests(TestCase):
     def setUp(self):
         temporary = TemporaryDirectory()
         self.addCleanup(temporary.cleanup)
-        self.root = Path(temporary.name)
+        self.root = Path(temporary.name).resolve()
         self.brand = "PlasticHubs"
         self.run = "corpus-test"
         self.article = self.write_article("target.md", "target")

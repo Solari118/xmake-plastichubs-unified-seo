@@ -59,7 +59,7 @@ class WriterMemoryTests(unittest.TestCase):
     def setUp(self):
         self.temporary = tempfile.TemporaryDirectory()
         self.addCleanup(self.temporary.cleanup)
-        self.root = Path(self.temporary.name)
+        self.root = Path(self.temporary.name).resolve()
         self.state = self.root / "writer-state.json"
         self.article = self.root / "article.md"
         self.article.write_text("条件和材料决定工艺选择。", encoding="utf-8")
