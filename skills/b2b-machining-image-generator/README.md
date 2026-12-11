@@ -35,10 +35,10 @@ Use $b2b-machining-image-generator. 直接生成图片：
 
 Source package:
 
-`C:\Users\Lostk\Documents\B2B机加工生图\b2b-machining-image-generator`
+`skills/b2b-machining-image-generator`
 
 Active Codex install target:
 
-`C:\Users\Lostk\.codex\skills\b2b-machining-image-generator`
+`~/.codex/skills\b2b-machining-image-generator`
 
 Validate the source package before syncing the active install.

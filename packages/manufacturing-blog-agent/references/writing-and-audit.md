@@ -9,6 +9,10 @@
 5. 技术断言写明条件、单位、材料或工艺范围。未经证明的精确数值、资质、节省比例、交期或性能结论不得进入文章。/ State conditions, units, material, and process scope for technical claims. Exclude unsupported exact figures, credentials, savings, lead times, and performance outcomes.
 6. 英语稿自然、适合本次读者方向；避免空泛开头、堆砌关键词、套用统一模板及无证据的优越性措辞。/ Write natural English for the selected reader mode. Avoid generic openings, keyword stuffing, fixed outlines, and unsupported superiority claims.
 
+正式送审英文正文超过 2,000 词，采用用户明确提出的更高下限。排除标题、表格、FAQ、参考资料、CTA 和链接地址，计数与当前正文 SHA-256 绑定。
+
+The English body exceeds 2,000 words before Audit, subject to any higher explicit minimum. Exclude headings, tables, FAQs, references, CTAs and link URLs. Bind the count to the current article SHA-256.
+
 ## 作者自检 / Writer self-check
 
 作者核对 Plan 依赖、标题与正文一致性、全部必要问题、来源与断言、近期同站文章的语义角色和节奏、FAQ、CTA、内链、拼写与可读性。问题修复后才交独立 Audit；自检不得写 `GREEN`。

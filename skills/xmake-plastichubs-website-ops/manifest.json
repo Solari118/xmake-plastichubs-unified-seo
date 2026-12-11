@@ -1,8 +1,8 @@
 {
   "name": "xmake-plastichubs-website-ops",
-  "version": "0.5.0",
+  "version": "0.6.1",
   "owner": "Lostk",
-  "updated_at": "2026-07-03",
+  "updated_at": "2026-09-17",
   "status": "active",
   "maturity_tier": "production",
   "lifecycle_stage": "library",
@@ -37,5 +37,6 @@
     "route_trace_required": true,
     "batch_variation_plan_required": true,
     "visual_qa_required_for_preview_and_word": true
-  }
+  },
+  "shared_marketing_policy": "group-marketing-20260917-1"
 }

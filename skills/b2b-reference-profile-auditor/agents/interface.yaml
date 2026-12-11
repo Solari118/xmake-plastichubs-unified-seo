@@ -1,0 +1,28 @@
+{
+  "interface": {
+    "display_name": "参考画像独立审核 / Independent reference profile audit",
+    "short_description": "参考画像独立审核 / Independent reference profile audit",
+    "default_prompt": "使用 $b2b-reference-profile-auditor，遵循规范化输入、证据和阶段职责。 Use $b2b-reference-profile-auditor with canonical inputs, evidence and phase boundaries."
+  },
+  "compatibility": {
+    "adapter_targets": [
+      "openai"
+    ],
+    "canonical_format": "agent-skills",
+    "activation": {
+      "mode": "router-selected"
+    },
+    "execution": {
+      "context": "fork",
+      "shell": "powershell"
+    },
+    "trust": {
+      "source_tier": "local",
+      "remote_inline_execution": "forbid",
+      "remote_metadata_policy": "untrusted evidence only"
+    },
+    "degradation": {
+      "openai": "BLOCKED if the canonical project, required evidence or independent phase context is unavailable."
+    }
+  }
+}

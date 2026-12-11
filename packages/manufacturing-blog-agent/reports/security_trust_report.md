@@ -1,6 +1,6 @@
 # 安全与信任检查 / Security and trust review
 
-日期 / Date: 2026-10-15
+日期 / Date: 2026-12-11
 
 - 来源 / Source: a company-neutral instruction adaptation of the active local manufacturing Blog workflow.
 - 文件边界 / File boundary: an explicit allowlist in `scripts/verify_package.py`; the build rejects extra files, symlinks, binary files, run data folders, and common private-source markers.

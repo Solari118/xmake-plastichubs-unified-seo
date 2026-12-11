@@ -1,0 +1,14 @@
+{
+  "should_trigger": [
+    "Parse supplied manufacturing reference articles into evidence-bound profiles",
+    "Ingest reference articles into the same-brand corpus"
+  ],
+  "should_not_trigger": [
+    "Generate a standalone industrial image",
+    "Publish a WordPress page"
+  ],
+  "near_neighbor": [
+    "Audit an already analyzed reference profile independently",
+    "Write the final blog article"
+  ]
+}

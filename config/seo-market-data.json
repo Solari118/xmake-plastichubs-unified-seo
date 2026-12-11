@@ -1,0 +1,60 @@
+{
+  "version": "1.0.0",
+  "required_sources": [
+    "semrush",
+    "gsc",
+    "ga4",
+    "seogets",
+    "google_serp",
+    "site_inventory",
+    "local_data"
+  ],
+  "freshness_days": {
+    "gsc": 7,
+    "ga4": 7,
+    "semrush": 30,
+    "google_serp": 0,
+    "site_inventory": 7,
+    "local_data": 30,
+    "seogets": 7
+  },
+  "access_modes": [
+    "in_app_browser",
+    "authorized_export",
+    "local_file"
+  ],
+  "sources": {
+    "semrush": {
+      "entry": null,
+      "role": "estimated_market_demand",
+      "browser_auth": "user_interactive"
+    },
+    "gsc": {
+      "entry": "https://search.google.com/search-console",
+      "role": "observed_site_search",
+      "browser_auth": "user_interactive"
+    },
+    "ga4": {
+      "entry": "https://analytics.google.com",
+      "role": "observed_landing_events",
+      "browser_auth": "user_interactive"
+    },
+    "seogets": {
+      "role": "verify_capabilities_and_underlying_lineage_before_use",
+      "entry": null
+    },
+    "google_serp": {
+      "role": "actual_organic_results",
+      "verification": "user_browser_verification_when_challenged"
+    },
+    "site_inventory": {
+      "role": "current_urls_and_content_actions"
+    },
+    "local_data": {
+      "role": "historical_support_not_current_demand_by_default"
+    }
+  },
+  "credentials_storage": false,
+  "routine_account_changes": false,
+  "required_check_is_not_required_metric": true
+}

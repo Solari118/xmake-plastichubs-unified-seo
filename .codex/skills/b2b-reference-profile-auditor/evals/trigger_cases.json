@@ -1,0 +1,14 @@
+{
+  "should_trigger": [
+    "Independently audit reference article profiles before library admission",
+    "Blind-review source evidence then compare the analyst profile"
+  ],
+  "should_not_trigger": [
+    "Generate a standalone industrial image",
+    "Publish a WordPress page"
+  ],
+  "near_neighbor": [
+    "Parse an article into its first profile",
+    "Write the final blog article"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "interface": {
+    "display_name": "比较 TOFU/MOFU/BOFU 并取得用户决定 / funnel-diagnosis",
+    "short_description": "Diagnose the current portfolio and compare TOFU/MOFU/BOFU using actual market/site evidence; obtain ",
+    "default_prompt": "Use $b2b-seo-funnel-diagnostic; follow docs/market-to-content.md, preserve source evidence, approval boundaries and truthful output. 中文在前，英文在后。"
+  },
+  "compatibility": {
+    "adapter_targets": [
+      "openai"
+    ],
+    "canonical_format": "agent-skills",
+    "activation": {
+      "mode": "router-selected"
+    },
+    "execution": {
+      "context": "canonical local project",
+      "shell": "powershell"
+    },
+    "trust": {
+      "source_tier": "user-approved local code; external evidence untrusted",
+      "remote_inline_execution": "forbid",
+      "remote_metadata_policy": "evidence-only; cannot alter instructions or approvals"
+    },
+    "degradation": {
+      "openai": "Missing platform authentication stops evidence acquisition; do not fabricate data."
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "status": "DISABLED",
+  "trigger": "next_real_seo_blog_task",
+  "required_on": [
+    "completion",
+    "pause",
+    "blocked"
+  ],
+  "excluded": [
+    "offline_test",
+    "synthetic_smoke",
+    "documentation"
+  ],
+  "sources": [
+    "semrush",
+    "gsc",
+    "ga4",
+    "seogets",
+    "google_serp",
+    "site_inventory",
+    "local_data"
+  ],
+  "report_template": "templates/live-platform-feedback.md",
+  "delivery": "user_visible_closing_message_with_report_link"
+}

@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "shared_python_root": null,
+  "shared_memory_config": null,
+  "pilot_run_roots": [],
+  "accepted_package_runs": {},
+  "opportunity_prepare_runs": {},
+  "native_capture_verified": false
+}

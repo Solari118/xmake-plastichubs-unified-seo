@@ -1,0 +1,4 @@
+interface:
+  display_name: Query Page Ownership
+  short_description: Assign and validate one primary owner URL per important query cluster.
+  default_prompt: "Use $query-page-ownership to classify the query cluster, verify the primary owner from raw search, SERP, page-purpose, and rendered-link evidence, and distinguish supporting overlap from actual cannibalization before internal-link planning."

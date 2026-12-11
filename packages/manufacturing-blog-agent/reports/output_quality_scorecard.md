@@ -1,10 +1,10 @@
 # 输出质量记录 / Output quality scorecard
 
-日期 / Date: 2026-10-15
+日期 / Date: 2026-12-11
 
 | 检查 / Check | 结果 / Result | 证据 / Evidence |
 | --- | --- | --- |
-| 主链完整性 / Route completeness | PASS | `SKILL.md` covers v8 market-to-topic gates, v9 references, Info, independent Audit, assets, metadata, final package, and performance review. |
+| 主链完整性 / Route completeness | PASS | `SKILL.md` covers v8 market-to-topic gates, v9 references, Info, independent Audit, assets, metadata, five-Word delivery, and performance review. |
 | 阶段边界 / Stage boundaries | PASS | `references/artifact-contract.md` separates writer self-check, independent Audit, content approval, and live publication. |
 | 隐私与打包 / Privacy and packaging | PASS | Explicit allowlist, static screen, ZIP reopen, SHA-256, and isolated extraction. |
 | 触发覆盖 / Trigger coverage | STRUCTURAL ONLY | `evals/trigger-cases.jsonl` contains three positive/partial and two negative cases; no model-run trigger evaluation was available. |

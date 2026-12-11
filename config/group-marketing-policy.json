@@ -1,0 +1,34 @@
+{
+  "version": "group-marketing-20261002-2",
+  "rubric_version": "20-point-v9-group-marketing-2",
+  "authority": "Local publishing owner and verified applicable evidence",
+  "relationships": [
+    {
+      "parent": "RapidDirect",
+      "subsidiary": "XMAKE"
+    },
+    {
+      "parent": "XMAKE",
+      "subsidiary": "PlasticHubs"
+    }
+  ],
+  "primary_publishers": [
+    "PlasticHubs",
+    "XMAKE"
+  ],
+  "group_names": [
+    "PlasticHubs",
+    "XMAKE",
+    "RapidDirect"
+  ],
+  "direct_group_inheritance_to_plastichubs": true,
+  "separate_credential_holder_check_required": false,
+  "repeat_group_relationship_approval_required": false,
+  "capability_source_types": [
+    "OWNER_CONFIRMED",
+    "APPROVED_COMPANY_KNOWLEDGE",
+    "OFFICIAL_GROUP_SOURCE"
+  ],
+  "default_delivery_profile": "PROSE_WITH_SEPARATE_FAQ",
+  "capabilities": []
+}

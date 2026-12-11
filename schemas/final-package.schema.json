@@ -2,16 +2,49 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Final Article Package",
   "type": "object",
-  "required": ["run_id", "article_version", "audit_version", "verdict", "outputs", "qa_status", "terminal_state"],
+  "required": ["run_id", "article_version", "audit_version", "verdict", "section_alignment_audit", "section_alignment_gate_status", "narrative_quality_gate_status", "release_gate_receipt", "release_gate_status", "outputs", "visual_asset_manifest", "image_metadata_manifest", "image_metadata_qa_status", "query_page_ownership_status", "internal_link_manifest", "internal_link_graph_status", "internal_link_release_receipt", "link_qa_status", "performance_review_schedule", "qa_status", "terminal_state"],
   "properties": {
     "run_id": {"type": "string"},
     "article_version": {"type": "string"},
     "audit_version": {"type": "string"},
     "verdict": {"const": "GREEN"},
+    "section_alignment_audit": {"type": "string"},
+    "section_alignment_gate_status": {"const": "PASS"},
+    "narrative_quality_gate_status": {"const": "PASS"},
+    "release_gate_receipt": {"type": "string", "minLength": 1},
+    "release_gate_status": {"const": "PASS"},
     "outputs": {"type": "array", "items": {"type": "string"}},
+    "visual_asset_manifest": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["asset_id", "file", "placement", "alt_text", "classification", "media_default_alt", "page_instance_alt", "title", "caption_policy", "description"],
+        "properties": {
+          "asset_id": {"type": "string"},
+          "file": {"type": "string"},
+          "placement": {"type": "string"},
+          "alt_text": {"type": "string"},
+          "classification": {"enum": ["informative", "decorative", "functional", "complex", "text", "group"]},
+          "media_default_alt": {"type": "string"},
+          "page_instance_alt": {"type": "string"},
+          "title": {"type": "string", "minLength": 1},
+          "caption_policy": {"enum": ["visible", "hidden"]},
+          "description": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "image_metadata_manifest": {"type": "string", "minLength": 1},
+    "image_metadata_qa_status": {"const": "PASS"},
+    "query_page_ownership_status": {"const": "PASS"},
+    "internal_link_manifest": {"type": "string"},
+    "internal_link_graph_status": {"const": "PASS"},
+    "internal_link_release_receipt": {"type": "string", "minLength": 1},
+    "link_qa_status": {"enum": ["Validated And Injected", "Blocked", "Not applicable"]},
+    "performance_review_schedule": {"type": "array", "items": {"enum": [30, 60, 90]}},
     "qa_status": {"enum": ["Rendered QA", "Structural QA Only", "Markdown QA"]},
     "terminal_state": {"enum": ["COMPLETED", "PHASE_COMPLETED"]}
   },
   "additionalProperties": false
 }
-

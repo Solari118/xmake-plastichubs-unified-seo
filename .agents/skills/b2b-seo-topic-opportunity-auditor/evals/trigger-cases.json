@@ -1,0 +1,14 @@
+[
+  {
+    "request": "独立验证选题证据和最终核心词",
+    "expected": true
+  },
+  {
+    "request": "Fix website navigation CSS",
+    "expected": false
+  },
+  {
+    "request": "Send a supplier email",
+    "expected": false
+  }
+]

@@ -1,2 +1,4 @@
-# Runtime orchestration and validation use Python standard library only.
+# Core orchestration uses the standard library. Extension validation requires
+# the pinned project-local parser configured in config/validation-runtime.json.
+PyYAML==6.0.3
 

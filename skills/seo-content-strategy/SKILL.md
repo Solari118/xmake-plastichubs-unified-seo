@@ -5,6 +5,12 @@ description: "Plan XMAKE and PlasticHubs SEO content strategy, keyword architect
 
 # SEO 内容策略 Skill
 
+## v8 routing boundary / v8 路由边界
+
+Campaign strategy remains here. Current opportunity scoring and shortlisting delegate to `b2b-seo-topic-opportunity-radar`; funnel decisions delegate to `b2b-seo-funnel-diagnostic`; frozen candidates require `b2b-seo-topic-opportunity-auditor`. Accepted single-topic structure planning remains with `b2b-seo-topic-map-builder`. Use the canonical pipeline and do not create a parallel approval route.
+
+本 Skill 保留组合策略职责；动态机会、漏斗诊断和独立选题审计分别交接专属阶段。已确定主题的结构规划仍由 Plan 负责，不重复建立批准流程。
+
 ## 技能描述
 
 为 XMAKE (xmake.com) 和 PlasticHubs (plastichubs.com) 两个制造业 B2B 独立站制定和执行系统化的 SEO 内容策略。涵盖关键词研究、内容规划、竞品分析、内容日历管理和效果追踪。
@@ -117,4 +123,10 @@ Plastic CNC Machining (Main Pillar)
 - [ ] Schema 标记（Article/FAQ/HowTo）
 - [ ] 字数 ≥ 1500（深度内容 ≥ 3000）
 - [ ] 反AI腔检查通过
-- [ ] 品牌隔离检查（不提兄弟品牌）
+- [ ] 集团关系与转化归属检查（允许相关母公司品牌提及）
+
+## 统一集团营销政策 / Shared Group Marketing Policy
+
+执行 `../../policies/group-marketing-policy.md` 和 `../../config/group-marketing-policy.json`；不再采用公开品牌隔离或逐篇原始证明门禁。保留当前页面归属、技术卖点、已批准集团能力与资质的直接继承及转化入口；不得另设持有人核对门槛。
+
+Apply the shared group policy and capability register. Public brand isolation and per-article raw-proof requirements are retired; preserve page ownership, approved technical selling points, direct inheritance of approved group capabilities and credentials, and conversion paths without a separate holder check.

@@ -1,0 +1,5 @@
+{"id":"contextual_owner_link","expect":"PASS","rule":"A contextual rendered anchor points from a supporting article to the verified same-brand owner URL."}
+{"id":"js_only_card","expect":"FAIL","rule":"A JavaScript click without rendered a href is not an edge."}
+{"id":"fixed_link_quota","expect":"FAIL","rule":"A fixed number of links per article is forbidden."}
+{"id":"wrong_owner","expect":"FAIL","rule":"A contextual link reinforces a conflicting owner URL."}
+{"id":"new_page_without_inbound","expect":"FAIL","rule":"A published page without verified inbound support fails release."}

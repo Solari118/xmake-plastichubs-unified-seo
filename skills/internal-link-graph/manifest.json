@@ -1,0 +1,18 @@
+{
+  "name": "internal-link-graph",
+  "version": "1.0.1",
+  "owner": "Lostk",
+  "updated_at": "2026-09-17",
+  "review_cadence": "per-release",
+  "status": "active",
+  "maturity_tier": "governed",
+  "lifecycle_stage": "governed",
+  "input_files": [
+    "file-backed fixture: state/seo/internal-links/page_nodes.csv",
+    "file-backed fixture: state/seo/internal-links/link_edges.csv",
+    "file-backed fixture: state/seo/query-page-ownership/query_page_ownership.csv"
+  ],
+  "output_contract": "current graph, desired graph, exact action manifest, release receipt, change log, rollback boundary",
+  "rollback_boundary": "versioned graph successor plus backup and approval references",
+  "shared_marketing_policy": "group-marketing-20260917-1"
+}

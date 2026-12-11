@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "独立验证选题证据和最终核心词 / topic-audit",
+    "short_description": "Independently audit frozen topic opportunities, evidence, primary keywords, contribution, ownership/",
+    "default_prompt": "Use $b2b-seo-topic-opportunity-auditor; follow docs/market-to-content.md, preserve source evidence, approval boundaries and truthful output. 中文在前，英文在后。"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "run_id": "fixture-image-metadata",
+  "brand": "PlasticHubs",
+  "mode": "manual-package",
+  "page_type": "service-page",
+  "page_title": "Plastic 3D Printing",
+  "page_url": null,
+  "assets": [
+    {
+      "asset_id": "sls-depowdering-01",
+      "file": "assets/plastic-3d-printing-sls-depowdering.png",
+      "filename": "plastic-3d-printing-sls-depowdering.png",
+      "classification": "informative",
+      "purpose": "Show the SLS post-processing step",
+      "placement": "After the post-processing introduction",
+      "section_heading": "SLS Depowdering and Finishing",
+      "media_default_alt": "Technician removing powder from SLS plastic parts in an enclosed depowdering station",
+      "page_instance_alt": "Technician removing residual powder from SLS 3D-printed parts before inspection",
+      "title": "SLS 3D Printing Depowdering",
+      "caption": "",
+      "caption_policy": "hidden",
+      "caption_reason": "Nearby page copy already explains the process.",
+      "description": "SLS depowdering production image for the PlasticHubs service page post-processing section.",
+      "wordpress_payload": {
+        "alt_text": "Technician removing powder from SLS plastic parts in an enclosed depowdering station",
+        "title": "SLS 3D Printing Depowdering",
+        "caption": "",
+        "description": "SLS depowdering production image for the PlasticHubs service page post-processing section."
+      },
+      "upload_receipt": null
+    }
+  ],
+  "qa_status": "PASS",
+  "terminal_state": "PHASE_COMPLETED"
+}

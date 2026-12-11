@@ -1,0 +1,14 @@
+{
+  "name": "b2b-seo-topic-opportunity-radar",
+  "version": "1.0.1",
+  "owner": "Lostk",
+  "status": "active",
+  "maturity_tier": "production",
+  "lifecycle_stage": "production",
+  "review_cadence": "monthly",
+  "target_platforms": [
+    "openai"
+  ],
+  "updated_at": "2026-09-17",
+  "shared_marketing_policy": "group-marketing-20260917-1"
+}

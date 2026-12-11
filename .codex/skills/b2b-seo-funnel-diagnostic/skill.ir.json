@@ -1,0 +1,53 @@
+{
+  "schema_version": "2.0.0",
+  "name": "b2b-seo-funnel-diagnostic",
+  "title": "B2B Seo Funnel Diagnostic",
+  "job_to_be_done": "Diagnose the current portfolio and compare TOFU/MOFU/BOFU using actual market/site evidence; obtain user funnel approval before formal topic discovery.",
+  "trigger_surface": {
+    "description": "Diagnose the current portfolio and compare TOFU/MOFU/BOFU using actual market/site evidence; obtain user funnel approval before formal topic discovery.",
+    "should_trigger": [
+      "Diagnose the current portfolio and compare TOFU/MOFU/BOFU using actual market/site evidence; obtain user funnel approval before formal topic discovery."
+    ],
+    "should_not_trigger": [],
+    "edge_cases": []
+  },
+  "workflow": {
+    "steps": [
+      "Understand the request.",
+      "Execute the main task.",
+      "Validate the result."
+    ],
+    "decision_points": [],
+    "failure_modes": []
+  },
+  "resources": {
+    "references": [],
+    "scripts": [],
+    "assets": [],
+    "reports": []
+  },
+  "eval_plan": {
+    "trigger": [
+      "evals\\trigger-cases.json"
+    ],
+    "output": [],
+    "adversarial": [],
+    "baseline": "without_skill"
+  },
+  "risk": {
+    "output_risk": "low",
+    "execution_risk": "low",
+    "trust_boundary": "personal"
+  },
+  "governance": {
+    "owner": "",
+    "maturity": "scaffold",
+    "review_cadence": "",
+    "review_due": ""
+  },
+  "targets": [],
+  "source_files": [
+    "SKILL.md",
+    "agents/interface.yaml"
+  ]
+}

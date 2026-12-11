@@ -1,3 +1,3 @@
-canonical_root: C:\Users\Lostk\Documents\agent-project
+canonical_root: .
 instructions: ../AGENTS.md
 default_skill: manufacturing-content-pipeline

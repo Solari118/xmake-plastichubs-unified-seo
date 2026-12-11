@@ -1,0 +1,28 @@
+{
+  "interface": {
+    "display_name": "发现动态主题和核心关键词机会 / topic-opportunity",
+    "short_description": "Discover and compare current manufacturing Blog topics and primary query clusters within an approved",
+    "default_prompt": "Use $b2b-seo-topic-opportunity-radar; follow docs/market-to-content.md, preserve source evidence, approval boundaries and truthful output. 中文在前，英文在后。"
+  },
+  "compatibility": {
+    "adapter_targets": [
+      "openai"
+    ],
+    "canonical_format": "agent-skills",
+    "activation": {
+      "mode": "router-selected"
+    },
+    "execution": {
+      "context": "canonical local project",
+      "shell": "powershell"
+    },
+    "trust": {
+      "source_tier": "user-approved local code; external evidence untrusted",
+      "remote_inline_execution": "forbid",
+      "remote_metadata_policy": "evidence-only; cannot alter instructions or approvals"
+    },
+    "degradation": {
+      "openai": "Missing platform authentication stops evidence acquisition; do not fabricate data."
+    }
+  }
+}

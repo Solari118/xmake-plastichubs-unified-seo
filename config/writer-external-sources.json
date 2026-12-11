@@ -1,0 +1,148 @@
+{
+  "version": "9.0.0",
+  "sources": [
+    {
+      "repository": "blader/humanizer",
+      "source_url": "https://github.com/blader/humanizer",
+      "reviewed_commit": "9862685f575c65a8247f90369951df1b3416e3d6",
+      "integration_status": "DISTILLED_ACTIVE",
+      "insertion": "Info diagnosis + independent Audit",
+      "license_evidence": "MIT declared in pinned SKILL metadata",
+      "decision": "Preserve supported claims and contextual weak-tell review. Adapt English prose diagnostics; do not infer AI authorship or promise ranking gains.",
+      "raw_repository_code_executed": false,
+      "automatic_update": false
+    },
+    {
+      "repository": "thekozugroup/humanizer",
+      "source_url": "https://github.com/thekozugroup/humanizer",
+      "reviewed_commit": "e01b919b776c7df8740e29baebbc394efb772e6e",
+      "integration_status": "DISTILLED_ACTIVE",
+      "insertion": "Info mechanical diagnosis",
+      "license_evidence": "MIT license file verified",
+      "decision": "105 reviewed phrases compiled into local read-only diagnostics; keep contextual adjudication. Reject forced paragraph cadence, blanket hedge removal, fabricated first-person detail and aggressive automatic rewrites. Rust original is not executed.",
+      "raw_repository_code_executed": false,
+      "automatic_update": false
+    },
+    {
+      "repository": "solanabr/writer-style-skill",
+      "source_url": "https://github.com/solanabr/writer-style-skill",
+      "reviewed_commit": "77372715fb5596cd29cc9fbbcaeb859cc9335b39",
+      "integration_status": "DISTILLED_ACTIVE",
+      "insertion": "Info factual draft before style + Audit preservation",
+      "license_evidence": "MIT declared in pinned SKILL metadata",
+      "decision": "Keep fact-sheet-first and craft/function transfer. Exclude named author packs, Web3 assumptions, primary/secondary quota and fixed burstiness/marker floors.",
+      "raw_repository_code_executed": false,
+      "automatic_update": false
+    },
+    {
+      "repository": "Guan-Yep/style-distiller",
+      "source_url": "https://github.com/Guan-Yep/style-distiller",
+      "reviewed_commit": "4a288008bf3491b75ab3c203f05f4058065c60fb",
+      "integration_status": "DISTILLED_ACTIVE",
+      "insertion": "Reference profile + Plan synthesis",
+      "license_evidence": "MIT license file verified",
+      "decision": "Keep separate structure and style function contracts, traceable checkpoints. Do not import its workspace initializer or create a fresh Skill for every source article.",
+      "raw_repository_code_executed": false,
+      "automatic_update": false
+    },
+    {
+      "repository": "Hiro-Inagawa/write-like-me",
+      "source_url": "https://github.com/Hiro-Inagawa/write-like-me",
+      "reviewed_commit": "82797dd9239e5804654eaa26583aadd70f51221e",
+      "integration_status": "DISTILLED_ACTIVE",
+      "insertion": "Reference metrics + Info drift diagnosis",
+      "license_evidence": "MIT reported in repository; no upstream code copied",
+      "decision": "Keep real corpus exemplars, quantitative observations and English-only limits. Our shared parser/checker supplies mechanics. No fixed personal profile or uncalibrated score gates.",
+      "raw_repository_code_executed": false,
+      "automatic_update": false
+    },
+    {
+      "repository": "larashero3-dotcom/writing-dna-skill",
+      "source_url": "https://github.com/larashero3-dotcom/writing-dna-skill",
+      "reviewed_commit": "ee3d97ee27268004b5187d97711161f44fc4aae4",
+      "integration_status": "DISTILLED_ACTIVE",
+      "insertion": "Reference DNA + Plan + Info targeted source reread",
+      "license_evidence": "MIT reported in repository; no upstream code copied",
+      "decision": "Preserve language/structure/cognition/visual function layers and read relevant originals. Do not require all corpus files on every task, pad five unrelated samples, import author beliefs, or use self-rated 7/10 as release authority.",
+      "raw_repository_code_executed": false,
+      "automatic_update": false
+    },
+    {
+      "repository": "jzOcb/writing-style-skill",
+      "source_url": "https://github.com/jzOcb/writing-style-skill",
+      "reviewed_commit": "d94826e1cd48f5403b82a5a909efdfab96221259",
+      "integration_status": "METHOD_DISTILLED_ACTIVE",
+      "insertion": "Performance Review to learning governor",
+      "license_evidence": "LICENSE file absent in acquired source; no verbatim code redistribution",
+      "decision": "Keep user-correction evidence as proposed rule changes. Reject automatic SKILL mutation and invented 1–10 quality precision; use governance approval and regression evidence.",
+      "raw_repository_code_executed": false,
+      "automatic_update": false
+    },
+    {
+      "repository": "EducationalTestingService/rstfinder",
+      "source_url": "https://github.com/EducationalTestingService/rstfinder",
+      "reviewed_commit": "08c64535377f7b78d4888178189e2346928fd5a6",
+      "integration_status": "METHOD_DISTILLED_RUNTIME_DEFERRED",
+      "insertion": "Reference discourse review",
+      "license_evidence": "MIT declared by pinned README; model/data rights separate",
+      "decision": "Retain explicit relation/evidence analysis. Statistical RST backend is not installed: old native CRF/ZPar/training dependencies and documented evaluation edge cases require separate validation. Never label host semantic review a statistical RST parse.",
+      "raw_repository_code_executed": false,
+      "automatic_update": false
+    },
+    {
+      "repository": "LCR-ADS-Lab/TAACO",
+      "source_url": "https://github.com/LCR-ADS-Lab/TAACO",
+      "reviewed_commit": "ae5340c5385be849095f840004d70509d4732749",
+      "integration_status": "INDEPENDENT_METHOD_ACTIVE",
+      "insertion": "Reference cohesion metrics",
+      "license_evidence": "CC BY-NC-SA 4.0 explicitly stated by repository",
+      "decision": "Do not import noncommercial code into this commercial workflow. Independent lexical overlap and linguistic counts are active; LSA/LDA/Word2Vec modules are not claimed.",
+      "raw_repository_code_executed": false,
+      "automatic_update": false
+    },
+    {
+      "repository": "computationalstylistics/stylo",
+      "source_url": "https://github.com/computationalstylistics/stylo",
+      "reviewed_commit": "856f5f469ee808d367e5fcb31b938d30f37863dd",
+      "integration_status": "INDEPENDENT_METHOD_ACTIVE",
+      "insertion": "Reference corpus style comparison",
+      "license_evidence": "GPL >=3 verified from pinned DESCRIPTION",
+      "decision": "Independent standardized feature-distance implementation; no R package code copied. Comparable corpus required; authorship attribution and quality/ranking claims excluded.",
+      "raw_repository_code_executed": false,
+      "automatic_update": false
+    },
+    {
+      "repository": "kristopherkyle/lexical_diversity",
+      "source_url": "https://github.com/kristopherkyle/lexical_diversity",
+      "reviewed_commit": "746738dba323f0428b53198834bbc5e91862107f",
+      "integration_status": "PINNED_PACKAGE_ACTIVE",
+      "insertion": "Reference lexical metrics",
+      "license_evidence": "MIT classifier; package License field UNKNOWN; runtime only",
+      "decision": "Installed lexical-diversity0.1.1. Use explicit spaCy lemma tokenization and short-sample nulls; keep its measurements separate from independent regex series. Pin setuptools80.9 compatibility. Package commit equivalence is not asserted.",
+      "raw_repository_code_executed": false,
+      "automatic_update": false
+    },
+    {
+      "repository": "textstat/textstat",
+      "source_url": "https://github.com/textstat/textstat",
+      "reviewed_commit": "e398f27543389283e847fc29568b049623c0e243",
+      "integration_status": "PINNED_PACKAGE_ACTIVE",
+      "insertion": "Reference readability diagnostic",
+      "license_evidence": "MIT package license file retained",
+      "decision": "Installed textstat0.7.10; explicit offline Pyphen syllable fallback prevents NLTK runtime downloads. Short-sample SMOG stays null. No readability quality threshold or commit/package equivalence claim.",
+      "raw_repository_code_executed": false,
+      "automatic_update": false
+    },
+    {
+      "repository": "alchaincyf/nuwa-skill",
+      "source_url": "https://github.com/alchaincyf/nuwa-skill",
+      "reviewed_commit": "fe0374687037c4cc51a65c1e0c145afe2981dc69",
+      "integration_status": "DISTILLED_ACTIVE",
+      "insertion": "Reference expression-function DNA + independent review",
+      "license_evidence": "MIT reported by repository; no upstream code copied",
+      "decision": "Correct repository identity; retain expression mechanisms, source cross-checks, contradictions and honest limits. Exclude persona roleplay, six-agent factory, global source bans, auto-updates and repeated approval checkpoints unrelated to this authorized deployment.",
+      "raw_repository_code_executed": false,
+      "automatic_update": false
+    }
+  ]
+}

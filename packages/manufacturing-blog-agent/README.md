@@ -4,9 +4,18 @@
 
 This is a **standalone public Agent Skill** derived from the current private workflow. It covers market and topic gates, dual SERP and reference review, Blog writing, independent audit, images and metadata, and delivery checks. It carries no company material, brand configuration, historical article, run database, credential, or private path. The user supplies run evidence, approvals, and brand settings locally.
 
+## 下载 / Download
+
+- [v2.0.0 ZIP](../manufacturing-blog-agent-v2.0.0.zip)
+- [SHA-256](../manufacturing-blog-agent-v2.0.0.sha256)
+
+GitHub 仓库根目录提供 v9.0.0 路由器和可执行验证脚本。此 ZIP 可作为独立 Skill 安装。
+
+The repository root provides the v9.0.0 router and executable validators. Install this ZIP as a standalone Skill.
+
 ## 安装 / Install
 
-1. 解压 `manufacturing-blog-agent-v1.0.0.zip`。/ Extract `manufacturing-blog-agent-v1.0.0.zip`.
+1. 解压 `manufacturing-blog-agent-v2.0.0.zip`。/ Extract `manufacturing-blog-agent-v2.0.0.zip`.
 2. 将其中的 `manufacturing-blog-agent` 文件夹复制到你的 Codex Skills 目录，并重新启动或刷新 Skill 发现。/ Copy the contained `manufacturing-blog-agent` folder into your Codex Skills directory and restart or refresh Skill discovery.
 3. 以 `SKILL.md` 为执行入口，按 `templates/` 创建本地运行文件；不要把含有真实公司数据的运行文件提交到本仓库。/ Use `SKILL.md` as the entry point and create local run files from `templates/`; do not commit populated company data here.
 

@@ -1,0 +1,53 @@
+{
+  "schema_version": "2.0.0",
+  "name": "b2b-seo-topic-opportunity-auditor",
+  "title": "B2B Seo Topic Opportunity Auditor",
+  "job_to_be_done": "Independently audit frozen topic opportunities, evidence, primary keywords, contribution, ownership/actions and scores; issue targeted findings without self-approving production.",
+  "trigger_surface": {
+    "description": "Independently audit frozen topic opportunities, evidence, primary keywords, contribution, ownership/actions and scores; issue targeted findings without self-approving production.",
+    "should_trigger": [
+      "Independently audit frozen topic opportunities, evidence, primary keywords, contribution, ownership/actions and scores; issue targeted findings without self-approving production."
+    ],
+    "should_not_trigger": [],
+    "edge_cases": []
+  },
+  "workflow": {
+    "steps": [
+      "Understand the request.",
+      "Execute the main task.",
+      "Validate the result."
+    ],
+    "decision_points": [],
+    "failure_modes": []
+  },
+  "resources": {
+    "references": [],
+    "scripts": [],
+    "assets": [],
+    "reports": []
+  },
+  "eval_plan": {
+    "trigger": [
+      "evals\\trigger-cases.json"
+    ],
+    "output": [],
+    "adversarial": [],
+    "baseline": "without_skill"
+  },
+  "risk": {
+    "output_risk": "low",
+    "execution_risk": "low",
+    "trust_boundary": "personal"
+  },
+  "governance": {
+    "owner": "",
+    "maturity": "scaffold",
+    "review_cadence": "",
+    "review_due": ""
+  },
+  "targets": [],
+  "source_files": [
+    "SKILL.md",
+    "agents/interface.yaml"
+  ]
+}

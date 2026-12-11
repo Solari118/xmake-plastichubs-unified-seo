@@ -1,9 +1,9 @@
 version: 1
 name: plastichubs-article-output
 enabled: false
-project_root: "C:\\Users\\Lostk\\Documents\\文章规划提示词-Plan"
-entry_agent: unified-seo-pipeline
-route: "SEO Core -> Plan -> Info -> Audit -> B2B Asset -> Website Ops/Word"
+project_root: "."
+entry_agent: manufacturing-content-pipeline
+route: "Approved Topic/Keyword -> CTA Decision -> Plan -> Info -> Audit -> B2B Image -> WordPress Image Metadata -> Final Output"
 live_data_source: "config/live-seo-data-source.yaml"
 approval_policy:
   user_supplied_keyword: bypass
@@ -28,3 +28,7 @@ output:
     - WAITING_FOR_KEYWORD_APPROVAL
     - BLOCKED
 runtime_note: "This file is a scheduler contract. It does not create a Windows or Codex automation until an external scheduler invokes the project."
+
+cta_required: approved_full_light_none
+opportunity_state_required: true
+radar_schedule: config/topic-radar-schedule.json

@@ -1,0 +1,14 @@
+[
+  {
+    "request": "发现动态主题和核心关键词机会",
+    "expected": true
+  },
+  {
+    "request": "Fix website navigation CSS",
+    "expected": false
+  },
+  {
+    "request": "Send a supplier email",
+    "expected": false
+  }
+]

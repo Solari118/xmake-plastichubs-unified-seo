@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "status": "uncalibrated_user_approved_initial_configuration",
+  "lead_quality_feedback": false,
+  "weights": {
+    "TOFU": {"demand":18,"momentum":12,"serp":15,"intent":10,"site_fit":12,"contribution":15,"direct_inquiry":3,"assisted_inquiry":8,"timeliness":5,"production_readiness":2},
+    "MOFU": {"demand":12,"momentum":8,"serp":15,"intent":15,"site_fit":10,"contribution":15,"direct_inquiry":8,"assisted_inquiry":10,"timeliness":3,"production_readiness":4},
+    "BOFU": {"demand":8,"momentum":5,"serp":15,"intent":15,"site_fit":10,"contribution":10,"direct_inquiry":20,"assisted_inquiry":5,"timeliness":2,"production_readiness":10}
+  },
+  "funnel_weights": {"market_demand":20,"coverage_deficit":20,"visibility":15,"inquiry_leverage":20,"competitor_gap":15,"link_readiness":10},
+  "risk_max": {"cannibalization":15,"shelf_life":5,"volatility":3,"maintenance":2},
+  "anchors": [0,25,50,75,100],
+  "unknown_policy": "bounded_interval_no_imputation",
+  "max_repairs": 2,
+  "max_deep_candidates": 10,
+  "shortlist_limit": 5,
+  "confidence_policy": "mean_of_decision_specific_evidence_dimensions",
+  "confidence_dimensions": ["coverage","freshness","completeness","reliability","independence"]
+}

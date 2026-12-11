@@ -1,0 +1,4 @@
+interface:
+  display_name: Internal Link Graph
+  short_description: Build and validate evidence-backed internal-link graphs and exact actions.
+  default_prompt: "Use $internal-link-graph to load the selected-brand query owner, compare rendered current links with the desired buyer journey, emit exact source/target/anchor actions, and validate the release receipt without fixed link counts or automatic mass deployment."

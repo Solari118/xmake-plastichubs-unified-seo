@@ -1,0 +1,20 @@
+{
+  "name": "b2b-reference-article-intelligence",
+  "version": "9.0.1",
+  "owner": "Lostk",
+  "status": "active",
+  "maturity_tier": "governed",
+  "lifecycle_stage": "governed",
+  "review_cadence": "monthly",
+  "updated_at": "2026-09-17",
+  "target_platforms": [
+    "openai"
+  ],
+  "install_scope": "canonical-project-only",
+  "input_files": [
+    "../../tests/test_reference_engine.py"
+  ],
+  "output_contract": "workflows/writer-v9.md",
+  "rollback_boundary": "Restore only changed canonical managed files from deployment baseline; preserve private data and new corpus snapshots.",
+  "shared_marketing_policy": "group-marketing-20260917-1"
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "enabled": false,
+  "entry": "manufacturing-content-pipeline",
+  "mode": "discovery_only",
+  "requires": "approved funnel policy or user funnel decision",
+  "production_requires": [
+    "topic_approval",
+    "cta_approval"
+  ],
+  "budget": 10,
+  "deduplicate_by": [
+    "brand",
+    "market",
+    "query_cluster_id",
+    "content_action"
+  ],
+  "runtime_note": "Contract only; no automation activated."
+}

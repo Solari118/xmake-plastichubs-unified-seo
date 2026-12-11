@@ -1,0 +1,39 @@
+{
+  "positive_concepts": {
+    "owned_phase": {
+      "weight": 1.0,
+      "phrases": [
+        "audit",
+        "blind review",
+        "blind-review",
+        "独立审核",
+        "盲审"
+      ]
+    }
+  },
+  "negative_concepts": {
+    "other_phase": {
+      "weight": 1.0,
+      "exclusive": true,
+      "phrases": [
+        "parse",
+        "ingest",
+        "first profile",
+        "首次解析"
+      ]
+    },
+    "article_or_publication": {
+      "weight": 1.0,
+      "exclusive": true,
+      "phrases": [
+        "final blog",
+        "publish",
+        "standalone industrial image"
+      ]
+    }
+  },
+  "fallback_positive_concepts": [
+    "owned_phase"
+  ],
+  "threshold_explanation": "Phase-scoped heuristic coverage, not an LLM routing accuracy estimate; actual canonical routing is artifact-driven."
+}

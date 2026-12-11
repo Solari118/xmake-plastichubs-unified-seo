@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "writer-run-state.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "run_id",
+    "brand",
+    "mode"
+  ],
+  "properties": {
+    "wechat_reference": {"type": "boolean"},
+    "research_request": {"type": "object", "required": ["path", "sha256"]},
+    "research_obligations": {"type": "array", "items": {"type": "object"}},
+    "research_requested": {"type": "boolean"},
+    "revision_scope_hash": {"type": "string"},
+    "run_id": {
+      "type": "string"
+    },
+    "plan_bundle": {
+      "type": "string"
+    },
+    "article": {
+      "type": "string"
+    },
+    "quality": {
+      "type": "string"
+    },
+    "application": {
+      "type": "string"
+    },
+    "originality": {
+      "type": "string"
+    },
+    "content_approval": {
+      "type": "string"
+    },
+    "soft_override": {
+      "type": "string"
+    },
+    "image_manifest": {
+      "type": "string"
+    },
+    "metadata_manifest": {
+      "type": "string"
+    },
+    "delivery": {
+      "type": "string"
+    },
+    "final_release": {
+      "type": "string"
+    },
+    "publication_receipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      }
+    },
+    "brand": {
+      "enum": [
+        "XMAKE",
+        "PlasticHubs"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "write",
+        "corpus_ingest"
+      ]
+    },
+    "delivery_mode": {
+      "enum": [
+        "PACKAGE",
+        "LIVE"
+      ]
+    },
+    "upstream": {
+      "type": "object"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "library_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "execution_evidence": {
+      "type": "string",
+      "minLength": 1
+    },
+    "plan_brief": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reader_orientation": {
+      "type": "object",
+      "required": ["approval_id", "source_ref", "user_statement", "timestamp", "scope", "actor", "decision", "kind", "subject_hash", "brand", "run_id"],
+      "properties": {
+        "scope": {"enum": ["偏向科普文", "偏向无专业知识的大众"]},
+        "actor": {"const": "user"},
+        "decision": {"const": "approved"},
+        "kind": {"const": "reader_orientation"}
+      }
+    },
+    "reader_comprehension_review": {
+      "type": "string",
+      "minLength": 1
+    },
+    "info_rewrite_requested": {
+      "type": "boolean"
+    },
+    "delivery_files": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "mode": {
+            "const": "corpus_ingest"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "library_path",
+          "sources"
+        ]
+      }
+    }
+  ]
+}

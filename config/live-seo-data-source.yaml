@@ -1,11 +1,11 @@
 version: 1
 name: authenticated-live-seo-data
-enabled: true
+enabled: false
 purpose: "Read-only current keyword, SERP, and site evidence for XMAKE and PlasticHubs SEO tasks."
 
 primary_source:
   type: authenticated_browser
-  provider: "Semrush workspace accessed through sem.seogroup.club"
+  provider: "User-authorized Semrush workspace"
   session_owner: user
   session_requirement: "User signs in interactively in the Codex in-app browser. Do not store credentials, cookies, session URLs, or tokens in this project."
   allowed_operations:
@@ -36,7 +36,7 @@ required_trace_fields:
 fallback_policy:
   order:
     - "authenticated live source"
-    - "data/plastichubs/keywords/PlasticHubs_SEMrush_All_Keywords_Classified_2026-07-10.xlsx when relevant"
+    - "user-authorized local keyword export"
     - "strategy-only recommendation without numeric claims"
   browser_timeout_status: Degraded
   unavailable_session_status: Unavailable

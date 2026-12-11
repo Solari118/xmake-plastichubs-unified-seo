@@ -1,0 +1,4 @@
+interface:
+  display_name: "WordPress Image Metadata"
+  short_description: "Create and verify WordPress image metadata"
+  default_prompt: "Use $wordpress-image-metadata to prepare or verify accessible SEO-ready metadata for every WordPress image."

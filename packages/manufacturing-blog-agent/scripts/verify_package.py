@@ -54,7 +54,7 @@ def collect_files(root: Path) -> list[Path]:
     for path in files:
         if path.is_symlink() or path.suffix.lower() not in ALLOWED_SUFFIXES:
             raise ValueError(f"unapproved file: {path}")
-        if any(part in {"__pycache__", ".git", "data", "knowledge", "output", "runs"} for part in path.parts):
+        if any(part in {"__pycache__", ".git", "data", "knowledge", "output", "runs"} for part in path.relative_to(root).parts):
             raise ValueError(f"unapproved directory: {path}")
     return files
 

@@ -1,4 +1,15 @@
 {
-  "name":"manufacturing-blog-writer","version":"1.0.0","owner":"Lostk","updated_at":"2026-07-16","status":"active","maturity_tier":"production","lifecycle_stage":"production","review_cadence":"monthly","target_platforms":["openai","generic"]
+  "name": "manufacturing-blog-writer",
+  "version": "1.1.1",
+  "owner": "Lostk",
+  "updated_at": "2026-09-17",
+  "status": "active",
+  "maturity_tier": "production",
+  "lifecycle_stage": "production",
+  "review_cadence": "monthly",
+  "target_platforms": [
+    "openai",
+    "generic"
+  ],
+  "shared_marketing_policy": "group-marketing-20260917-1"
 }
-

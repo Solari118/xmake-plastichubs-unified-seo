@@ -23,13 +23,13 @@ General statements about Xmake self-operated factories, owned equipment, in-hous
 
 For Xmake pages in this project, `ISO 9001` and `ISO 13485` may be used as company certification claims because the project owner has confirmed them as Xmake credentials.
 
-Do not extend these certifications to Plastichubs, specific factories, individual processes, medical-grade production, regulated product approval, or industry-specific compliance unless a separate source confirms that exact claim.
+PlasticHubs may describe group ISO quality-system support. Preserve actual certificate holder/scope; do not invent separate brand certificates, medical-product approvals or regulated qualifications.
 
 ## Ordinary Capability Default
 
 Public Xmake copy may say `Xmake provides`, `Xmake offers`, `we offer`, `in-house`, `self-operated factories`, and `owned equipment` for ordinary requested services. Do not require supplier-level evidence, Chinese corporate-registration records, or separate public proof for those general statements.
 
-Do not identify suppliers, partner factories, routing arrangements, or commercial relationships. Do not name Plastichubs/xmake or another upstream provider in public-facing content unless the user explicitly requests an internal artifact.
+Use the owner-approved group relationship and capability policy in `policies/group-marketing-policy.md`; relevant XMAKE/RapidDirect mentions and group-supported capabilities are allowed. Preserve the publishing brand's service focus and conversion destination.
 
 Exact counts, areas, locations, models, tolerances, lead times, quantified capacity, certifications, or guarantees may be used when supplied by the user, project files, or official Xmake pages. Without an exact source, omit the number or guarantee; do not downgrade the underlying capability.
 

@@ -1,0 +1,68 @@
+{
+  "version": "20-point-v9-group-marketing-2",
+  "dimensions": [
+    {
+      "id": "intent",
+      "max": 3,
+      "label": "意图任务 / Intent · 3",
+      "criteria": "①批准的开篇和答案时机实现；②主Query及必要子任务满足；③读者完成标准与页面意图／批准偏离一致。\nApproved answer timing; complete main/subtasks; reader job and intent fit."
+    },
+    {
+      "id": "depth",
+      "max": 4,
+      "label": "技术深度与增量 / Depth · 4",
+      "criteria": "①关键条件和边界完整；②必要机理／取舍准确解释；③适用的规则／例证帮助理解或决策；④冻结的主要优势及必需SERP缺口真实落实。\nConditions; mechanisms/tradeoffs; useful rules/examples; approved advantage and gaps."
+    },
+    {
+      "id": "seo",
+      "max": 2,
+      "label": "SEO查询 / SEO · 2",
+      "criteria": "①标题/H1与主主题一致且自然覆盖；②必要问题／实体及同品牌内链意图覆盖，无堆词。\nClear title/topic coverage; essential questions/entities and appropriate link targets."
+    },
+    {
+      "id": "citation",
+      "max": 2,
+      "label": "可引用性 / Citation · 2",
+      "criteria": "①答案单元清楚、实体无歧义；②关键主张能映射证据和限定，不伪造来源。\nClear answer units/entities; traceable, qualified claims."
+    },
+    {
+      "id": "brand",
+      "max": 3,
+      "label": "品牌商业 / Brand · 3",
+      "criteria": "①页面品牌、服务范围与相关集团关系准确；②执行获批CTA模式及最新授权的加强；③具体能力卖点和商业下一步帮助转化，无无依据删减。\nCorrect publisher/scope and relevant group relationship; approved CTA mode and authorized strengthening; useful concrete capabilities and conversion action without unjustified removals."
+    },
+    {
+      "id": "trust",
+      "max": 3,
+      "label": "可信证据 / Trust · 3",
+      "criteria": "①关键技术主张与工艺一致；②参数及认证对应负责人确认／批准企业资料／集团官方来源，主体和适用范围正确；③证据局限真实但不把缺少原始报告当成能力不存在。\nCorrect process claims; owner/company/group-supported parameters and credentials with accurate scope; honest evidence limits without demanding new raw reports."
+    },
+    {
+      "id": "structure",
+      "max": 2,
+      "label": "结构风格 / Structure · 2",
+      "criteria": "①批准章节、答案位置、顺序／比例和引用功能得到执行；②对同品牌语料有理由充分的差异、自然清楚且无未解决复制问题。\nExecute the approved shape/function; justified corpus diversity and natural original expression."
+    },
+    {
+      "id": "readiness",
+      "max": 1,
+      "label": "发布准备 / Readiness · 1",
+      "criteria": "仅此项检查当前所需的交付字段、图片／文档和链接验证，完成得1，否则0；所缺内容列明，不冒充文笔问题。\nOnly this criterion rates required delivery fields, images/documents and link verification: one when complete, otherwise zero with the missing items listed."
+    }
+  ],
+  "green_minimum": 19,
+  "yellow_minimum": 15,
+  "hard_failure_verdict": "RED",
+  "shadow_100_point_gate": false,
+  "policy": "policies/group-marketing-policy.md",
+  "capability_registry": "config/group-marketing-policy.json",
+  "workflow_missing_evidence": "Report as separate gates; do not duplicate deductions across content criteria.",
+  "supplemental_reader_comprehension": {
+    "label": "阅读理解难度 / Reader comprehension",
+    "maximum": 4,
+    "required_for_new_blogs_from": "2026-09-28 Asia/Shanghai",
+    "workflow": "workflows/blog-reader-orientation.md",
+    "separate_from_20_point_total": true,
+    "green_requires": "4/4 and no unresolved reader-orientation gate"
+  }
+}

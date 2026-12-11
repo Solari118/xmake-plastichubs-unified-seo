@@ -1,0 +1,16 @@
+{
+  "name": "query-page-ownership",
+  "version": "1.0.1",
+  "owner": "Lostk",
+  "updated_at": "2026-09-17",
+  "review_cadence": "per-release",
+  "status": "active",
+  "maturity_tier": "governed",
+  "lifecycle_stage": "governed",
+  "input_files": [
+    "file-backed fixture: state/seo/query-page-ownership/query_page_ownership.csv"
+  ],
+  "output_contract": "one primary owner, supporting URLs, evidence boundary, conflict class, confidence, approval requirement",
+  "rollback_boundary": "versioned ownership record; no automatic URL mutation",
+  "shared_marketing_policy": "group-marketing-20260917-1"
+}

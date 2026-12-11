@@ -4,6 +4,7 @@
 - Article path and SHA-256 / 正文路径及哈希：
 - Plan path and SHA-256 / Plan 路径及哈希：
 - Reviewer / 独立审查者：
+- English body word count and article SHA-256 / 英文正文词数及哈希：
 - Score / 文章分数（0–20）：
 - Reader comprehension / 理解评分（0–4，独立记录）：
 - Verdict / 结论：`GREEN` | `REVISION_REQUIRED` | `BLOCKED`

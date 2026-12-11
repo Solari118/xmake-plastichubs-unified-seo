@@ -38,7 +38,9 @@ If web image search is unavailable, use user-provided references or domain knowl
 
 ## Concept Expansion
 
-Normal mode must return three differentiated options. Vary the technical angle or presentation method, not just camera angle.
+For article visuals, choose a count from the actual narrative. The minimum of three is not an instruction to stop at three. Plan the full set before generating any one asset: assign each a reader question, section, dominant scene, shot scale, visible action, and distinct visual contribution. Balance real-looking stock/parts with actual machine operations and cutting close-ups; show installed end-use products when they clarify why the part matters. Inspection is one option, not a default repeated motif. Reject a visual concept that consists mainly of words and arrows when the article needs an image of physical subject matter. A process relationship may still be shown through a coherent physical scene with minimal labels.
+
+For a standalone concept consultation, normal mode returns three differentiated options. For an approved full-article pipeline, choose the coordinated storyboard and proceed; do not pause for a separate user choice per image. Vary the technical angle or presentation method, not just camera angle.
 
 Eligible methods include:
 
@@ -57,16 +59,16 @@ Format:
 
 Every final prompt must follow this order:
 
-1. **Visual Base** — choose a clean isometric technical illustration, exploded view, cross-section, or minimalist industrial aesthetic. Preserve realistic metallic or polymer material gradients; never default to pure black and white.
+1. **Visual Base** — choose the scene-specific medium: credible industrial photograph, active-machining documentary view, macro cutting close-up, installed-product context, isometric technical illustration, exploded view, or cross-section. Restrained editorial humor is allowed when it explains the reader problem. Preserve realistic metallic or polymer material response; never default to pure black and white.
 2. **Engineering Subject** — name the exact object, material, finish, orientation, and visible components.
 3. **Technical Logic** — state the process, cause, failure, thermal zone, layer behavior, flow path, or comparison the image must explain.
-4. **Annotation System** — use fine leader lines with dot markers, concise sans-serif labels, and restrained data callout boxes. Use vibrant orange-red `#ea543f` for guide lines, highlighted zones, arrows, markers, and supporting visual focus.
-5. **Constraints** — pure white or very light neutral-gray background; flat studio lighting; one coherent standalone image; no collage, montage, contact sheet, unrelated panels, watermark, or unrequested logo. In-image English text must be extremely short, such as `Thermal Zone` or `Fail Point`; no explanations or paragraphs.
+4. **Annotation System** — use fine leader lines and concise labels only when they improve understanding; a realistic machining or application photo may need no annotation. When annotations are justified, use `#ea543f` sparingly for guide lines and focal markers.
+5. **Constraints** — choose background and lighting for the scene: clean studio for isolated technical comparison, credible workshop for machining, and plausible real setting for applications. Keep one coherent standalone image; no collage, montage, contact sheet, unrelated panels, watermark, or unrequested logo. In-image English text, if needed, must be extremely short; no explanatory paragraphs.
 6. **Quality Instructions** — technically plausible geometry, crisp edges, clean spacing, realistic material response, legible hierarchy, restrained professional composition, textbook authority.
 
 Append this negative constraint block:
 
-`Negative constraints: no anime, no cartoon, no cinematic lighting, no dramatic color grading, no messy background, no pure monochrome, no pure black and white, no long text, no collage, no decorative sci-fi elements, no impossible geometry.`
+`Negative constraints: no misleading certification or customer implication, no impossible tool/part geometry, no unsafe-looking machine interaction, no fabricated measurement display, no long text, no collage or unrelated panels, no watermark, no unrequested logo. Avoid anime, exaggerated cartoon, and dramatic color grading unless a restrained editorial illustration is deliberately selected for the article.`
 
 ## Generation Contract
 

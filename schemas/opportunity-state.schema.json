@@ -1,0 +1,25 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Market-to-content run state v8",
+  "type":"object",
+  "required":["run_id"],
+  "properties":{
+    "research_request":{"type":"object","required":["path","sha256"]},
+    "research_obligations":{"type":"array","items":{"type":"object"}},
+    "research_requested":{"type":"boolean"},
+    "run_id":{"type":"string","minLength":1},
+    "mode":{"enum":["full_pipeline","discovery_only","standalone_image","performance_review"]},
+    "detected":{"enum":["none","topic","approved_topic","plan_brief","article","audited_article","article_with_assets","article_with_metadata","published_article"]},
+    "data":{"type":"object","required":["run_id","source_checks","decision_requirements"]},
+    "funnel":{"type":"object","properties":{"mode":{"enum":["AUTO","USER_SELECTED"]}}},
+    "candidate":{"type":"object"},
+    "audit":{"type":"object"},
+    "adopted_input":{"type":"object","required":["topic","primary_keyword"]},
+    "repair_attempts":{"type":"integer","minimum":0},
+    "funnel_approval":{"$ref":"#/$defs/approval"},
+    "topic_approval":{"$ref":"#/$defs/approval"},
+    "cta_approval":{"$ref":"#/$defs/approval"},
+    "cta":{"type":"object","required":["mode"],"properties":{"mode":{"enum":["FULL","LIGHT","NONE"]}}}
+  },
+  "$defs":{"approval":{"type":"object","required":["kind","actor","decision","subject_hash","timestamp","user_statement"],"properties":{"kind":{"enum":["topic","funnel","cta","data_downgrade"]},"actor":{"const":"user"},"decision":{"enum":["APPROVED","OVERRIDE"]},"subject_hash":{"type":"string","pattern":"^[a-f0-9]{64}$"},"timestamp":{"type":"string","format":"date-time"},"user_statement":{"type":"string","minLength":1}}}}
+}

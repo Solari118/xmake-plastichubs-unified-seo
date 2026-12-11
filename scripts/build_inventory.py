@@ -11,10 +11,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = {
-    "plan": Path(r"C:\Users\Lostk\Documents\文章规划提示词-Plan"),
-    "info": Path(r"C:\Users\Lostk\Documents\文章撰写提示词-Info"),
-    "audit": Path(r"C:\Users\Lostk\Documents\文章优化提示词2.0-Aduit"),
-    "b2b-image": Path(r"C:\Users\Lostk\Documents\B2B机加工生图"),
+    "plan": ROOT.parent / "文章规划提示词-Plan",
+    "info": ROOT.parent / "文章撰写提示词-Info",
+    "audit": ROOT.parent / "文章优化提示词2.0-Aduit",
+    "b2b-image": ROOT.parent / "B2B机加工生图",
 }
 SCOPES = {
     "plan": ["AGENTS.md", "project.yaml", "codex-project.yaml", "README.md", "agents", "config", "data", "docs", "hooks", "skills", "tools", "integrated-assets"],

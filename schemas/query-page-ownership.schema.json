@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Query Page Ownership",
+  "type": "object",
+  "required": ["cluster_id", "cluster_name", "brand", "primary_intent", "primary_owner_url", "supporting_urls", "page_type", "status", "confidence", "evidence_boundary", "last_reviewed"],
+  "properties": {
+    "cluster_id": {"type": "string", "minLength": 1},
+    "cluster_name": {"type": "string", "minLength": 1},
+    "brand": {"enum": ["XMAKE", "PlasticHubs"]},
+    "primary_intent": {"type": "string", "minLength": 1},
+    "secondary_intents": {"type": "array", "items": {"type": "string"}},
+    "primary_owner_url": {"type": "string", "format": "uri"},
+    "supporting_urls": {"type": "array", "items": {"type": "string", "format": "uri"}},
+    "page_type": {"type": "string"},
+    "business_value": {"type": "number", "minimum": 0},
+    "commercial_relevance": {"type": "number", "minimum": 0},
+    "status": {"enum": ["ACTIVE", "CONFLICT", "PROPOSED", "RETIRED"]},
+    "conflict_class": {"enum": ["none", "legitimate_multi_page", "supporting_overlap", "actual_cannibalization", "missing_evidence"]},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "evidence_boundary": {"type": "string", "minLength": 1},
+    "last_reviewed": {"type": "string", "format": "date"}
+  },
+  "additionalProperties": true
+}

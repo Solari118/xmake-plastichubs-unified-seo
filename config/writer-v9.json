@@ -1,0 +1,35 @@
+{
+  "version": "9.0.0",
+  "default_new_run": "9.0.0",
+  "legacy_mode": "verifiable_existing_artifacts_only",
+  "library": "data/reference-library/articles.sqlite",
+  "reference_skills": [
+    "b2b-reference-article-intelligence",
+    "b2b-reference-profile-auditor"
+  ],
+  "agents": [
+    "reference-intelligence",
+    "reference-profile-audit"
+  ],
+  "shared_editorial_repair_limit": 2,
+  "reference_mode": "COMPOSITE_REFERENCE",
+  "calibration": {
+    "status": "UNVALIDATED",
+    "human_labelled_heldout_count": 0,
+    "sample_stages": [
+      20,
+      50,
+      100
+    ],
+    "automatic_probability_gates": false
+  },
+  "experimental_dynamics": false,
+  "lead_quality_scoring": false,
+  "growth_verified": false,
+  "live_platform_test": "PENDING_NEXT_REAL_TASK",
+  "private_payload_export": false,
+  "delivery_modes": [
+    "PACKAGE",
+    "LIVE"
+  ]
+}

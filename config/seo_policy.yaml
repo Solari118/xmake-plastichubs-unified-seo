@@ -1,0 +1,79 @@
+version: 1
+project_context:
+  brands: [XMAKE, PlasticHubs]
+  primary_search_engine: Google Search
+  cms: WordPress
+  page_builder: Elementor
+
+page_taxonomy:
+  - homepage
+  - hub
+  - service
+  - sub_service
+  - material
+  - industry
+  - solution
+  - capability
+  - finishing
+  - faq
+  - guide
+  - blog
+  - case_study
+
+confidence_rules:
+  single_metric_execution: forbidden
+  seo_gets_requires_raw_validation: true
+  semrush_is_estimate: true
+  ga4_query_conversion_attribution: forbidden
+
+approval_rules:
+  mode: PROPOSAL_FIRST
+  human_required:
+    - redirect_301
+    - canonical_change
+    - delete_page
+    - change_url
+    - navigation_change
+    - global_template_change
+    - mass_internal_link_deployment
+
+query_ownership_rules:
+  primary_owner_per_cluster: 1
+  keyword_match_only: forbidden
+  merge_from_multi_url_visibility: forbidden
+  evidence_priority:
+    - raw_gsc_query_page_history
+    - live_serp_composition
+    - page_purpose_and_type
+    - rendered_internal_link_signals
+
+internal_link_rules:
+  source_of_truth: live_rendered_dom
+  require_crawlable_anchor: true
+  current_graph_state: state/seo/internal-links/current_graph.json
+  desired_graph_state: state/seo/internal-links/desired_graph.json
+  query_ownership_state: state/seo/query-page-ownership/query_page_ownership.csv
+  fixed_link_count: forbidden
+  exact_match_anchor_ratio: forbidden
+  gsc_links_as_live_inventory: forbidden
+  new_page_release_gate: required
+  candidate_weights:
+    semantic_relevance: 1.2
+    query_ownership_fit: 1.2
+    target_strategic_priority: 1.0
+    user_journey_value: 1.0
+    source_strength: 0.7
+    search_opportunity: 0.8
+    conversion_evidence: 0.8
+    commercial_relevance: 0.8
+    risk_penalty: 1.0
+
+evidence_rules:
+  missing_evidence_label: missing evidence
+  public_links_default: same_brand_same_domain
+  competitor_urls: Internal — Not for Publication
+
+review_loop_rules:
+  max_review_attempts: 3
+  targeted_validation_required: true
+  full_regression_required: true

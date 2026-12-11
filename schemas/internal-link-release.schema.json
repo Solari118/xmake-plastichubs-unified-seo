@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Internal Link Release Receipt",
+  "type": "object",
+  "required": ["release_id", "brand", "target_url", "query_role_defined", "owner_supporting_relationship_defined", "parent_hub_defined", "inbound_links_exist", "outbound_links_exist", "query_ownership_conflict_check", "canonical_destinations_check", "rendered_dom_verified", "affected_pages_recrawled", "approval_record", "backup_reference", "rollback_reference", "status"],
+  "properties": {
+    "release_id": {"type": "string", "minLength": 1},
+    "brand": {"enum": ["XMAKE", "PlasticHubs"]},
+    "target_url": {"type": "string", "format": "uri"},
+    "query_role_defined": {"const": true},
+    "owner_supporting_relationship_defined": {"const": true},
+    "parent_hub_defined": {"const": true},
+    "inbound_links_exist": {"const": true},
+    "outbound_links_exist": {"const": true},
+    "query_ownership_conflict_check": {"const": "PASS"},
+    "canonical_destinations_check": {"const": "PASS"},
+    "rendered_dom_verified": {"const": true},
+    "affected_pages_recrawled": {"const": true},
+    "approval_record": {"type": "string", "minLength": 1},
+    "backup_reference": {"type": "string", "minLength": 1},
+    "rollback_reference": {"type": "string", "minLength": 1},
+    "status": {"const": "PASS"}
+  },
+  "additionalProperties": true
+}

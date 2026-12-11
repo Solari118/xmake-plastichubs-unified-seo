@@ -1,41 +1,206 @@
 name: manufacturing-content-pipeline
-version: 1
+version: 8
 canonical_order:
+  - market-data
+  - funnel-diagnosis
+  - funnel-approval
+  - topic-opportunity
+  - topic-audit
+  - topic-approval
+  - cta-decision
   - plan
+  - reader-orientation
   - info
   - audit
   - b2b-image
+  - wordpress-image-metadata
   - final-output
+  - performance-review
 entry_detection:
-  topic_or_keyword: plan
-  accepted_plan_brief: info
+  campaign_or_weekly_keyword_selection: seo-opportunity-orchestrator
+  no_topic: market-data
+  topic_or_keyword: topic-opportunity
+  adopted_topic_and_keyword: cta-decision
+  accepted_plan_brief: reader-orientation
   article_draft: audit
   audited_article_without_assets: b2b-image
-  audited_article_with_assets: final-output
+  audited_article_with_assets_without_metadata: wordpress-image-metadata
+  audited_article_with_assets_and_metadata: final-output
   standalone_image: b2b-image
+  published_article_with_metrics: performance-review
 transitions:
+  market-data:
+    executor: scripts/topic_opportunity.py
+    advance: evidence-and-object-bound-approval-required
+  funnel-diagnosis:
+    executor: scripts/topic_opportunity.py
+    advance: evidence-and-object-bound-approval-required
+  funnel-approval:
+    executor: scripts/topic_opportunity.py
+    advance: evidence-and-object-bound-approval-required
+  topic-opportunity:
+    executor: scripts/topic_opportunity.py
+    advance: evidence-and-object-bound-approval-required
+  topic-audit:
+    executor: scripts/topic_opportunity.py
+    advance: evidence-and-object-bound-approval-required
+  topic-approval:
+    executor: scripts/topic_opportunity.py
+    advance: evidence-and-object-bound-approval-required
+  cta-decision:
+    executor: scripts/topic_opportunity.py
+    advance: evidence-and-object-bound-approval-required
   plan:
-    pass: info
+    pass_after_top_ten_query_owner_internal_link_section_reference_shape_fingerprint_faq_cta_gate: reader-orientation
     keyword_approval_required: WAITING_FOR_KEYWORD_APPROVAL
+    intent_or_format_approval_required: WAITING_FOR_INTENT_APPROVAL
+    google_verification_required: WAITING_FOR_USER_BROWSER_VERIFICATION
+    tool_or_sandbox_permission_required: WAITING_FOR_TOOL_PERMISSION
+    best_effort_downgrade_requires_explicit_approval: WAITING_FOR_USER_BROWSER_VERIFICATION
     blocked: BLOCKED
+  reader-orientation:
+    user_choice_recorded_and_valid_for_run: info
+    missing_choice: WAITING_FOR_READER_ORIENTATION
   info:
-    pass: audit
+    pass_after_heading_lock_conversion_and_corpus_self_check: audit
     blocked: BLOCKED
   audit:
-    pass: b2b-image
-    info_rollback: info
-    plan_rollback: plan
+    pass_after_green_and_section_alignment_hard_gates: b2b-image
+    separate_reader_comprehension_0_to_4_required_for_new_blogs: true
+    execution_heading_body_alignment_hierarchy_english_faq_cta_or_corpus_defect: reader-orientation
+    intent_reference_section_map_format_archetype_or_rhythm_defect: plan
     user_guidance_required: BLOCKED
   b2b-image:
-    article_assets_complete: final-output
+    article_assets_complete: wordpress-image-metadata
     standalone_complete: PHASE_COMPLETED
     blocked: BLOCKED
+  wordpress-image-metadata:
+    manual_manifest_pass: final-output
+    live_manifest_pass: final-output
+    live_change_approval_required: WAITING_FOR_LIVE_CHANGE_APPROVAL
+    blocked: BLOCKED
   final-output:
-    pass: COMPLETED
-    structural_only: COMPLETED
+    pass_after_unified_release_and_rendered_internal_link_receipts: COMPLETED
+    structural_only: STRUCTURAL_QA_ONLY
+    published_monitoring_requested: performance-review
+    blocked: BLOCKED
+  performance-review:
+    review_complete: PHASE_COMPLETED
+    plan_feedback: plan
+    info_feedback: info
+    data_missing: WAITING_FOR_PERFORMANCE_DATA
     blocked: BLOCKED
 limits:
   audit_repair_cycles: 2
   image_attempts_per_asset: 2
 artifact_mutation: immutable_versioned_successor
+hard_gates:
+  plan:
+    - browser-verification-or-tool-permission-resolved
+    - no-unapproved-best-effort-downgrade
+    - complete-top-ten-per-page-analysis
+    - section-reference-map
+    - reference-shape-fingerprint
+    - article-rhythm-route
+    - mandatory-faq-plan
+    - approved-full-light-none-cta-policy
+    - query-page-ownership-record
+    - current-and-desired-internal-link-graphs
+    - exact-internal-link-action-manifest
+  info:
+    - heading-change-record
+    - scripts/validate_blog_conversion_modules.py
+    - scripts/validate_blog_narrative_quality.py
+    - scripts/validate_blog_corpus_similarity.py
+  audit:
+    - scripts/validate_heading_content_alignment.py
+    - scripts/validate_blog_narrative_quality.py
+    - section-alignment-audit
+    - machine-gates-pass
+    - semantic-shape-corpus-diversity
+    - green-required-before-final-output
+  wordpress-image-metadata:
+    - skills/wordpress-image-metadata/scripts/validate_image_metadata.py
+    - media-default-and-page-instance-alt
+    - explicit-caption-policy
+    - live-rendered-html-verification-when-applicable
+  final-output:
+    - scripts/validate_final_blog_release.py
+    - unified-release-gate-pass
+    - scripts/validate_internal_link_graph.py
+    - rendered-anchor-and-canonical-target-pass
+    - query-owner-conflict-pass
+    - affected-pages-recrawled
+    - approval-backup-rollback-recorded
+internal_link_subsystem:
+  policy: config/seo_policy.yaml
+  ownership_skill: query-page-ownership
+  graph_skill: internal-link-graph
+  current_graph: state/seo/internal-links/current_graph.json
+  desired_graph: state/seo/internal-links/desired_graph.json
+  ownership_state: state/seo/query-page-ownership/query_page_ownership.csv
+  proposal_first: true
+  mass_deployment_requires_approval: true
+conditional_research:
+  wechat:
+    trigger_phrases:
+      - 对微信公众号相关关键词文章进行参考
+      - 参考微信公众号文章
+      - 搜索微信公众号推文
+    skill: wechat-manufacturing-research
+    position: before-plan-or-info
+    artifact: private-wechat-reference-pack
+    replaces_google_top_ten: false
+    public_copy_permission: false
+auxiliary_preflight:
+  health_check:
+    skill: seo-run-health-check
+    required_for:
+      - scheduled-run
+      - multi-agent-run
+      - post-deployment-smoke
+  data_foundation:
+    skill: seo-data-foundation
+    required_for:
+      - campaign-keyword-selection
+      - evidence-dependent-strategy
+    stale_or_missing: WAITING_FOR_FRESH_DATA
+    freshness_defaults:
+      gsc_days: 7
+      ga4_days: 7
+      semrush_days: 30
+      live_serp: current_run
+  technical_preflight:
+    skill: seo-technical-preflight
+    required_for:
+      - create-update-consolidate-decision
+      - existing-url-optimization
+    live_change_required: WAITING_FOR_LIVE_CHANGE_APPROVAL
+  opportunity_orchestrator:
+    skill: seo-opportunity-orchestrator
+    required_for:
+      - campaign-or-weekly-selection
+      - conflicting-agent-proposals
+    single_user_supplied_keyword: optional
+post_review_learning:
+  skill: seo-learning-governor
+  input: completed-action-linked-30-60-90-day-evidence
+  rule_change: WAITING_FOR_GOVERNANCE_APPROVAL
+  automatic_skill_mutation: false
 
+writer_reference_extension:
+  version: 9.0.0
+  contract: workflows/writer-v9.md
+  insertion: plan_reference_subroute
+  standalone_mode: corpus_ingest
+  content_wait: WAITING_FOR_CONTENT_APPROVAL
+  shared_editorial_repairs: 2
+  final_gate: legacy_plus_writer_v9
+
+reader_orientation_extension:
+  effective_date: 2026-09-28
+  contract: workflows/blog-reader-orientation.md
+  stage: reader-orientation
+  missing_choice: WAITING_FOR_READER_ORIENTATION
+  audit_score: separate_0_to_4
+  legacy_20_point_rubric_unchanged: true

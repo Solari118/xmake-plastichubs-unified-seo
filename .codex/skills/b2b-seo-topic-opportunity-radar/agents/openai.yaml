@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "发现动态主题和核心关键词机会 / topic-opportunity",
+    "short_description": "Discover and compare current manufacturing Blog topics and primary query clusters within an approved",
+    "default_prompt": "Use $b2b-seo-topic-opportunity-radar; follow docs/market-to-content.md, preserve source evidence, approval boundaries and truthful output. 中文在前，英文在后。"
+  }
+}

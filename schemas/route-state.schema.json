@@ -2,15 +2,81 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Route State",
   "type": "object",
-  "required": ["run_id", "current_stage", "route_trace", "artifact_versions", "terminal_state"],
+  "required": [
+    "run_id",
+    "current_stage",
+    "route_trace",
+    "artifact_versions",
+    "terminal_state"
+  ],
   "properties": {
-    "run_id": {"type": "string"},
-    "current_stage": {"enum": ["plan", "info", "audit", "b2b-image", "final-output", "terminal"]},
-    "route_trace": {"type": "array", "items": {"type": "string"}},
-    "artifact_versions": {"type": "object"},
-    "repair_cycles": {"type": "integer", "minimum": 0, "maximum": 2},
-    "terminal_state": {"enum": ["ACTIVE", "COMPLETED", "PHASE_COMPLETED", "WAITING_FOR_KEYWORD_APPROVAL", "REVISION_REQUIRED", "BLOCKED"]}
+    "run_id": {
+      "type": "string"
+    },
+    "current_stage": {
+      "enum": [
+        "plan",
+        "info",
+        "audit",
+        "b2b-image",
+        "final-output",
+        "performance-review",
+        "terminal",
+        "market-data",
+        "funnel-diagnosis",
+        "funnel-approval",
+        "topic-opportunity",
+        "topic-audit",
+        "topic-approval",
+        "cta-decision",
+        "wordpress-image-metadata",
+        "decision-ledger"
+      ]
+    },
+    "route_trace": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "artifact_versions": {
+      "type": "object"
+    },
+    "repair_cycles": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2
+    },
+    "terminal_state": {
+      "enum": [
+        "ACTIVE",
+        "COMPLETED",
+        "PHASE_COMPLETED",
+        "WAITING_FOR_KEYWORD_APPROVAL",
+        "WAITING_FOR_INTENT_APPROVAL",
+        "WAITING_FOR_READER_ORIENTATION",
+        "WAITING_FOR_USER_BROWSER_VERIFICATION",
+        "WAITING_FOR_TOOL_PERMISSION",
+        "WAITING_FOR_FRESH_DATA",
+        "WAITING_FOR_LIVE_CHANGE_APPROVAL",
+        "WAITING_FOR_GOVERNANCE_APPROVAL",
+        "WAITING_FOR_PERFORMANCE_DATA",
+        "REVISION_REQUIRED",
+        "BLOCKED",
+        "WAITING_FOR_DATA_AUTHORIZATION",
+        "WAITING_FOR_DATA_UPLOAD",
+        "WAITING_FOR_FUNNEL_APPROVAL",
+        "WAITING_FOR_TOPIC_KEYWORD_APPROVAL",
+        "WAITING_FOR_CTA_APPROVAL",
+        "TOPIC_RESEARCH_REQUIRED",
+        "TOPIC_REVISION_REQUIRED",
+        "USER_OVERRIDE_REQUIRED",
+        "PHASE_READY",
+        "CANCELLED",
+        "WAITING_FOR_CONTENT_APPROVAL",
+        "WAITING_FOR_SOURCE_PRESENTATION"
+      ]
+    }
   },
   "additionalProperties": false
 }
-
